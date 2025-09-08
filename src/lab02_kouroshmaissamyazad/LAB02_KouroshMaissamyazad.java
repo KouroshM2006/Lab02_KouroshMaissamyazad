@@ -1,3 +1,6 @@
+//git repository: https://github.com/KouroshM2006/Lab02_KouroshMaissamyazad
+
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
@@ -42,6 +45,7 @@ public class LAB02_KouroshMaissamyazad extends Application {
         Label bottomLabel = new Label("Waiting...");
         Label lblImage = new Label();
         
+        //setting Vbox and labels alignment
         middle.setAlignment(Pos.CENTER);
         BorderPane.setAlignment(bottomLabel, Pos.CENTER);
         BorderPane.setAlignment(topLabel, Pos.CENTER);
